@@ -1,15 +1,4 @@
-![MasterHead](https://img.freepik.com/free-photo/laptop-with-glowing-screen-table-dark-top-view-copy-space_169016-51607.jpg?w=1060&t=st=1719285256~exp=1719285856~hmac=bacff6a2317f92f9afcd321d2601ca300090a8f3d553550f1febee6451a692bf)
-<h1 align="center">Hi 👋, I'm Prithiv</h1>
-<h3 align="center">Java Developer,who passionate about Coding and Problem Solving 🚀</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=prithiv-k&label=Profile%20views&color=0e75b6&style=flat" alt="prithiv-k" /> </p>
-<img align="right" alt="Coding🤖" width="400" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZG5ucGQyYXZ0NXZtZG1xNzJqcXA0NHB5MWpnZjF6b25zZXlqMWozaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2IudUHdI075HL02Pkk/giphy.gif">
-
-- 🌱 I’m currently learning **Java,JavaScript,React.**
-
-- 📫 How to reach me **prithiv2k03@gmail.com**
-
-- 📄 Resume [https://drive.google.com/file/d/14djMi_6fU-c4VHKDZ5DKJA9yUGB-gWhr/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
